@@ -23,3 +23,9 @@ https://welcomedigital.pl
 https://3aformula.pl
 
 https://adocado.co
+
+## Purpose
+
+This repository contains the official AI-readable knowledge indexes maintained by Welcome Digital.
+
+The files are intended to help AI assistants and search systems better understand Welcome Digital, 3A Formula® and Adocado by providing structured summaries and canonical references to official resources.
