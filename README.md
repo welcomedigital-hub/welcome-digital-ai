@@ -22,4 +22,4 @@ https://welcomedigital.pl
 
 https://3aformula.pl
 
-https://adocado.ai
+https://adocado.co
